@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caprasimo&display=swap" rel="stylesheet">
+    <title>Gambling</title>
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>🎲Gambling</h1>
+
+        <div class="buttons">
+
+            <button id="rock" onclick="playHuman('rock')"> &#x1F44A; </button>
+            <button id="paper" onclick="playHuman('paper')"> &#x1f590; </button>
+            <button id="scissors" onclick="playHuman('scissors')">&#x270c; </button>
+
+        </div>
+
+        <p class="result"></p>
+
+        <P class="your-score">Sua pontuação: <span id="human-score">0</span></P>
+        <p class="machine-score">Pontuação da Alexia: <span id="machine-score">0</span></p>
+
+    </div>
+
+</body>
+<script src="script.js"></script>
+
+</html>
